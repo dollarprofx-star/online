@@ -9,7 +9,7 @@
             <link>https://www.bbc.co.uk/sport/football</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 23:24:43 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 04:35:16 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/sport/football/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
@@ -23,12 +23,12 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d607/live/d955d820-efef-11f1-99b6-a35a62fa4264.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Fans will start to trust me when Man Utd win games - Pochettino]]></title>
-            <description><![CDATA[Manchester United head coach Mauricio Pochettino accepts that some of the club's supporters "don't trust" him currently but says that will change when the Red Devils start to win games.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o#0</guid>
-            <pubDate>Fri, 04 Dec 2026 18:49:00 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c2c/live/12662e40-f012-11f1-99b6-a35a62fa4264.jpg"/>
+            <title><![CDATA[MK Dons beat League One rivals Wycombe to reach FA Cup third round]]></title>
+            <description><![CDATA[Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup. ]]></description>
+            <link>https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o#0</guid>
+            <pubDate>Fri, 04 Dec 2026 23:36:57 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4078/live/198b1330-f02f-11f1-99a1-253766e7ad8b.jpg"/>
         </item>
         <item>
             <title><![CDATA[Saudi official Alalshikh to revive interest in Derby takeover]]></title>
@@ -146,6 +146,14 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/406a/live/4071a5f0-eff2-11f1-94e8-f5fc2bd6120d.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Bradford beat seventh-tier Wimborne to book third-round spot ]]></title>
+            <description><![CDATA[Bradford City beat seventh-tier Wimborne Town 2-0 in the second round of the FA Cup to advance to the third round. ]]></description>
+            <link>https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo#2</guid>
+            <pubDate>Fri, 04 Dec 2026 23:23:04 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2072/live/33cc4ec0-f030-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Fans will start to trust me when Man Utd win games - Pochettino]]></title>
             <description><![CDATA[Manchester United head coach Mauricio Pochettino accepts that some of the club's supporters "don't trust" him currently but says that will change when the Red Devils start to win games.]]></description>
             <link>https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -176,14 +184,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o#2</guid>
             <pubDate>Wed, 02 Dec 2026 23:59:19 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4168/live/f047dfa0-eea6-11f1-a094-5fdc692f3e33.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Are Man Utd genuinely one of the worst three teams in the league? ]]></title>
-            <description><![CDATA[Match of the Day's Kelly Cates, Danny Murphy and Ashley Williams discuss Man Utd's terrible start to the season, their poor defending against Newcastle and whether or not they are genuine relegation candidates.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo#2</guid>
-            <pubDate>Wed, 02 Dec 2026 23:59:13 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c103/live/ae7cb1c0-eea8-11f1-99a1-253766e7ad8b.jpg"/>
         </item>
         <item>
             <title><![CDATA[NI 'heading in the right direction' - McGinn]]></title>
@@ -282,6 +282,25 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/eb177540-d6af-11f1-a701-fddedf244c16.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Are Man Utd genuinely one of the worst three teams in the league? ]]></title>
+            <description><![CDATA[Match of the Day's Kelly Cates, Danny Murphy and Ashley Williams discuss Man Utd's terrible start to the season, their poor defending against Newcastle and whether or not they are genuine relegation candidates.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo#6</guid>
+            <pubDate>Wed, 02 Dec 2026 23:59:13 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c103/live/ae7cb1c0-eea8-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Murphy praises 'phenomenal' Haaland after he reaches 100 home goals for City]]></title>
+            <description><![CDATA[Match of the Day's Kelly Cates, Danny Murphy and Ashley Williams call Erling Haaland "devastating" as he reaches 100 home goals for Manchester City.
+
+
+]]></description>
+            <link>https://www.bbc.co.uk/sport/football/videos/cvj6l9le4k06o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/videos/cvj6l9le4k06o#6</guid>
+            <pubDate>Thu, 03 Dec 2026 00:26:35 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f77b/live/2fc41ad0-eead-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
             <title><![CDATA['We have to keep believing' - Pochettino urges Man Utd to 'stay strong']]></title>
             <description><![CDATA[Manchester United manager Mauricio Pochettino says his team must "keep believing" after losing 2-1 at Newcastle United, leaving the club 19th in the Premier League table. ]]></description>
             <link>https://www.bbc.co.uk/sport/football/videos/c64gnkvv7ejlo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -323,22 +342,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cqgm3n3j7ee2o#6</guid>
             <pubDate>Thu, 03 Dec 2026 00:14:42 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20bf/live/a27a99e0-eeae-11f1-99b6-a35a62fa4264.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Putellas and Bronze talk friendship and rivalry]]></title>
-            <description><![CDATA[Icons Alexia Putellas and Lucy Bronze discuss their incredible football journeys.]]></description>
-            <link>https://www.bbc.co.uk/iplayer/episode/m0035xqb?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/m0035xqb#6</guid>
-            <pubDate>Wed, 02 Dec 2026 17:00:00 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0pr1l4p.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Thomas-Asante double earns Coventry win over Ipswich]]></title>
-            <description><![CDATA[Brandon Thomas-Asante's double secures a vital win for Coventry City over Ipswich Town in the Premier League. The Sky Blues move up to 14th place and six points clear of the relegation zone after the 2-0 victory. ]]></description>
-            <link>https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo#6</guid>
-            <pubDate>Tue, 01 Dec 2026 22:54:12 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4724/live/8ef8fd30-edd7-11f1-99b6-a35a62fa4264.jpg"/>
         </item>
         <item>
             <title><![CDATA[Old favourite or new face - what now for Kilmarnock?]]></title>
