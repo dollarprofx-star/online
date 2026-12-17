@@ -9,11 +9,27 @@
             <link>https://www.bbc.co.uk/sport/football</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 19:19:53 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 00:58:52 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/sport/football/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
+        <item>
+            <title><![CDATA['Special' Nyoni impresses as youngsters bring excitement back to Anfield]]></title>
+            <description><![CDATA[Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals. ]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo#0</guid>
+            <pubDate>Wed, 16 Dec 2026 23:56:54 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why Arsenal & Man City enter play-offs without fear]]></title>
+            <description><![CDATA[Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo#0</guid>
+            <pubDate>Thu, 17 Dec 2026 00:20:59 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab5/live/3fdd3680-f9a8-11f1-83aa-1be806eb3ef7.png"/>
+        </item>
         <item>
             <title><![CDATA[Fifa to revamp Peace Prize after Trump controversy]]></title>
             <description><![CDATA[The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.]]></description>
@@ -31,22 +47,6 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ac/live/975b3870-f94a-11f1-91f0-89536d3253f4.jpg"/>
         </item>
         <item>
-            <title><![CDATA['Nonsense' - clubs frustrated by potential Man City January transfers]]></title>
-            <description><![CDATA[Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po#0</guid>
-            <pubDate>Wed, 16 Dec 2026 19:05:54 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Watford owner Pozzo in talks to sell Championship club]]></title>
-            <description><![CDATA[Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo#0</guid>
-            <pubDate>Wed, 16 Dec 2026 17:59:05 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/988c/live/e9bff5f0-f969-11f1-a11e-7d1d67700488.png"/>
-        </item>
-        <item>
             <title><![CDATA['Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw]]></title>
             <description><![CDATA[Former Senegal boss Pape Thiaw says a sense of "injustice" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&amp;at_campaign=rss</link>
@@ -55,10 +55,34 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f94/live/e10b63c0-f961-11f1-9ec6-e95abe20823b.jpg"/>
         </item>
         <item>
+            <title><![CDATA['Nonsense' - clubs frustrated by potential Man City January transfers]]></title>
+            <description><![CDATA[Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po#0</guid>
+            <pubDate>Wed, 16 Dec 2026 19:05:54 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Man Utd target Schlotterbeck move - Thursday's gossip]]></title>
+            <description><![CDATA[Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o#0</guid>
+            <pubDate>Wed, 16 Dec 2026 23:24:15 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca37/live/19a6e390-f97a-11f1-83aa-1be806eb3ef7.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Watford owner Pozzo in talks to sell Championship club]]></title>
+            <description><![CDATA[Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo#1</guid>
+            <pubDate>Wed, 16 Dec 2026 17:59:05 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/988c/live/e9bff5f0-f969-11f1-a11e-7d1d67700488.png"/>
+        </item>
+        <item>
             <title><![CDATA[Arsenal agree deal to appoint Cushing as manager]]></title>
             <description><![CDATA[Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.]]></description>
             <link>https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#0</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#1</guid>
             <pubDate>Wed, 16 Dec 2026 17:22:44 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg"/>
         </item>
@@ -66,25 +90,25 @@
             <title><![CDATA[Man City will still qualify for Europe if they win EFL Cup]]></title>
             <description><![CDATA[Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules. ]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo#0</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo#1</guid>
             <pubDate>Wed, 16 Dec 2026 13:25:47 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc19/live/c8b98c30-f94c-11f1-91f0-89536d3253f4.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[From Man Utd exit to a 'good moment' - what Amorim did next]]></title>
-            <description><![CDATA[Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo#0</guid>
-            <pubDate>Wed, 16 Dec 2026 07:28:27 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cba/live/3c0303c0-f79e-11f1-b770-bfef53247cca.png"/>
         </item>
         <item>
             <title><![CDATA[O'Neill cited by SFA over criticism of referee in Hearts defeat]]></title>
             <description><![CDATA[Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo#0</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo#1</guid>
             <pubDate>Wed, 16 Dec 2026 16:05:17 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/736f/live/24c57a40-f969-11f1-aa4a-73337801dd7a.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[From Man Utd exit to a 'good moment' - what Amorim did next]]></title>
+            <description><![CDATA[Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo#1</guid>
+            <pubDate>Wed, 16 Dec 2026 07:28:27 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cba/live/3c0303c0-f79e-11f1-b770-bfef53247cca.png"/>
         </item>
         <item>
             <title><![CDATA[Who am I? Plus today's other quizzes]]></title>
@@ -93,46 +117,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cklyej4xvny9o#1</guid>
             <pubDate>Wed, 16 Dec 2026 06:44:05 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"/>
-        </item>
-        <item>
-            <title><![CDATA[Dundee won't rush finding Pressley's successor - Longwell]]></title>
-            <description><![CDATA[Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o#1</guid>
-            <pubDate>Wed, 16 Dec 2026 15:54:07 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/04c20d50-f967-11f1-aa4a-73337801dd7a.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Arsenal won title despite most injuries in Europe]]></title>
-            <description><![CDATA[Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro#1</guid>
-            <pubDate>Wed, 16 Dec 2026 15:00:09 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[How Man Utd youngsters can help first-team situation]]></title>
-            <description><![CDATA[Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o#1</guid>
-            <pubDate>Wed, 16 Dec 2026 07:52:48 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/982c/live/db123b90-f8aa-11f1-a177-cdd300155b36.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[No win in nine - can O'Neil save big-spending Ipswich?]]></title>
-            <description><![CDATA[Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro#1</guid>
-            <pubDate>Wed, 16 Dec 2026 08:23:02 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/181f/live/18cc0a40-f885-11f1-9aef-8f395e25563d.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Prince William criticises football finance regulations]]></title>
-            <description><![CDATA[The Prince of Wales criticises football's financial regulations, saying they are "not fit for purpose" for all clubs.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmz6q50np066o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmz6q50np066o#1</guid>
-            <pubDate>Tue, 15 Dec 2026 20:35:36 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f96/live/58f8d650-f8c3-11f1-a579-c307dab33d90.jpg"/>
         </item>
         <item>
             <title><![CDATA[Hull punish Spurs' early errors to extend unbeaten run]]></title>
@@ -189,76 +173,60 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg"/>
         </item>
         <item>
-            <title><![CDATA[West Ham co-owner Sullivan faces new sexual misconduct claims]]></title>
-            <description><![CDATA[The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo#3</guid>
-            <pubDate>Tue, 15 Dec 2026 22:00:03 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Why Liverpool and Iraola must restore Anfield fear factor]]></title>
-            <description><![CDATA[Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o#3</guid>
-            <pubDate>Tue, 15 Dec 2026 16:58:53 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d71/live/007161d0-f8ac-11f1-94a5-a7bbb50a8a75.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Sorrow & joy - why Notts' new badge ideas are causing a stir]]></title>
-            <description><![CDATA[Notts County's plans to redesign their badge with a single magpie are causing a mixture of sorrow and joy in the city.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/ckregy41np91o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/ckregy41np91o#3</guid>
-            <pubDate>Wed, 16 Dec 2026 13:23:56 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4250/live/cad662a0-f955-11f1-b36e-f5b06db2f034.png"/>
-        </item>
-        <item>
-            <title><![CDATA[Cherki's perfect response serves as reminder of magical talent]]></title>
-            <description><![CDATA[After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo#3</guid>
-            <pubDate>Tue, 15 Dec 2026 23:20:06 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3add/live/243f5cc0-f8d9-11f1-8709-8773894d26e4.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Liverpool eye Newcastle's Willock - Wednesday's gossip]]></title>
-            <description><![CDATA[Newcastle midfielder Joe Willock is on Liverpool's radar, Arsenal are told the asking price for RB Leipzig's Antonio Nusa, Spurs consider forward options, plus more.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo#3</guid>
-            <pubDate>Tue, 15 Dec 2026 22:28:00 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfee/live/2d361e80-f8d5-11f1-b1df-b36f4258840e.png"/>
-        </item>
-        <item>
-            <title><![CDATA[Everton to stage gigs at Hill Dickinson Stadium]]></title>
-            <description><![CDATA[Stadium shows and summer concerts are part of plans revealed by Everton FC.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo#3</guid>
-            <pubDate>Wed, 16 Dec 2026 12:08:37 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecfd/live/fd4ce9a0-75d7-11f0-800c-75cc9c5c9883.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[The weird and wonderful phenomenon of 'positionless' players]]></title>
             <description><![CDATA[BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo#5</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo#3</guid>
             <pubDate>Tue, 15 Dec 2026 07:03:21 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04b8/live/e2eb0a60-f3e9-11f1-8b6e-afff613566be.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Iraola wants month off for players to maximise performance]]></title>
-            <description><![CDATA[European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o#5</guid>
-            <pubDate>Tue, 15 Dec 2026 10:46:04 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df34/live/284b0650-f89f-11f1-bf9a-b5a2f62eb40e.jpg"/>
+            <title><![CDATA[Vrancken demands 'top level' as Hearts enter defining four days]]></title>
+            <description><![CDATA[Wouter Vrancken urges Hearts to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially season-defining four-day spell.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo#3</guid>
+            <pubDate>Wed, 16 Dec 2026 19:54:15 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5448/live/036cbe10-f989-11f1-8ec8-a5714a53bc30.jpg"/>
         </item>
         <item>
-            <title><![CDATA[When is the EFL Cup semi-final draw?]]></title>
-            <description><![CDATA[The semi-final draw for this season's EFL Cup will take place later this week]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo#5</guid>
-            <pubDate>Wed, 16 Dec 2026 14:02:39 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71fa/live/dc712160-a09c-11f1-8a1f-314a01485cf4.jpg"/>
+            <title><![CDATA[Arsenal won title despite most injuries in Europe]]></title>
+            <description><![CDATA[Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro#3</guid>
+            <pubDate>Wed, 16 Dec 2026 15:00:09 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Dundee won't rush finding Pressley's successor - Longwell]]></title>
+            <description><![CDATA[Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o#3</guid>
+            <pubDate>Wed, 16 Dec 2026 15:54:07 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/04c20d50-f967-11f1-aa4a-73337801dd7a.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[No win in nine - can O'Neil save big-spending Ipswich?]]></title>
+            <description><![CDATA[Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro#3</guid>
+            <pubDate>Wed, 16 Dec 2026 08:23:02 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/181f/live/18cc0a40-f885-11f1-9aef-8f395e25563d.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Prince William criticises football finance regulations]]></title>
+            <description><![CDATA[The Prince of Wales criticises football's financial regulations, saying they are "not fit for purpose" for all clubs.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cmz6q50np066o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmz6q50np066o#3</guid>
+            <pubDate>Tue, 15 Dec 2026 20:35:36 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f96/live/58f8d650-f8c3-11f1-a579-c307dab33d90.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[How Man Utd youngsters can help first-team situation]]></title>
+            <description><![CDATA[Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o#5</guid>
+            <pubDate>Wed, 16 Dec 2026 07:52:48 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/982c/live/db123b90-f8aa-11f1-a177-cdd300155b36.jpg"/>
         </item>
         <item>
             <title><![CDATA['It still feels like the beginning' - Timber extends Arsenal deal]]></title>
@@ -269,20 +237,28 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f0d/live/ec5809f0-f93d-11f1-a1cb-233952900ca7.jpg"/>
         </item>
         <item>
-            <title><![CDATA['A lot of confusion' - why isn't Earps starting for London City?]]></title>
-            <description><![CDATA[Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cr20v920218qo#5</guid>
-            <pubDate>Tue, 15 Dec 2026 07:16:16 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63e5/live/d001b810-f7de-11f1-a11e-7d1d67700488.jpg"/>
+            <title><![CDATA[Sorrow & joy - why Notts' new badge ideas are causing a stir]]></title>
+            <description><![CDATA[Notts County's plans to redesign their badge with a single magpie are causing a mixture of sorrow and joy in the city.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/ckregy41np91o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/ckregy41np91o#5</guid>
+            <pubDate>Wed, 16 Dec 2026 13:23:56 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4250/live/cad662a0-f955-11f1-b36e-f5b06db2f034.png"/>
         </item>
         <item>
-            <title><![CDATA[Why McBurnie got yellow card for mask celebration - and Crooks didn't]]></title>
-            <description><![CDATA[Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo#5</guid>
-            <pubDate>Tue, 15 Dec 2026 12:08:58 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ce/live/02cdc600-f878-11f1-8602-43a0ec90194e.jpg"/>
+            <title><![CDATA[When is the EFL Cup semi-final draw?]]></title>
+            <description><![CDATA[The semi-final draw for this season's EFL Cup will take place later this week]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo#5</guid>
+            <pubDate>Wed, 16 Dec 2026 14:02:39 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71fa/live/dc712160-a09c-11f1-8a1f-314a01485cf4.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Everton to stage gigs at Hill Dickinson Stadium]]></title>
+            <description><![CDATA[Stadium shows and summer concerts are part of plans revealed by Everton FC.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo#5</guid>
+            <pubDate>Wed, 16 Dec 2026 12:08:37 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecfd/live/fd4ce9a0-75d7-11f0-800c-75cc9c5c9883.jpg"/>
         </item>
         <item>
             <title><![CDATA[Champions League jeopardy - Women's Football Weekly podcast]]></title>
@@ -333,14 +309,6 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0703/live/88ac4b40-f73b-11f1-a11e-7d1d67700488.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Hull's winning streak is longest in Premier League - and sums up its unpredictability]]></title>
-            <description><![CDATA[Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o#8</guid>
-            <pubDate>Mon, 14 Dec 2026 23:10:23 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ef28/live/d898e6b0-f874-11f1-b1cd-f33974b307a7.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Who has made Troy's Premier League team of the week?]]></title>
             <description><![CDATA[After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -349,20 +317,28 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b249/live/5fdd4f60-f7fa-11f1-8195-9b194497d3ab.png"/>
         </item>
         <item>
-            <title><![CDATA[England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final]]></title>
-            <description><![CDATA[England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo#8</guid>
-            <pubDate>Fri, 11 Dec 2026 17:44:45 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c997/live/da87ec70-f5b6-11f1-8195-9b194497d3ab.jpg"/>
+            <title><![CDATA['A lot of confusion' - why isn't Earps starting for London City?]]></title>
+            <description><![CDATA[Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cr20v920218qo#8</guid>
+            <pubDate>Tue, 15 Dec 2026 07:16:16 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63e5/live/d001b810-f7de-11f1-a11e-7d1d67700488.jpg"/>
         </item>
         <item>
-            <title><![CDATA[The Irishman thriving in Norway after leaving Liverpool]]></title>
-            <description><![CDATA[Trent Kone-Doherty speaks to BBC Sport about leaving Liverpool, his move to Norway and his ambitions to play for the Republic of Ireland.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o#8</guid>
-            <pubDate>Tue, 15 Dec 2026 07:51:12 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e433/live/ee710b10-f3fc-11f1-a443-271e54337b63.jpg"/>
+            <title><![CDATA[Charity renews calls for temporary concussion subs]]></title>
+            <description><![CDATA[Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo#8</guid>
+            <pubDate>Mon, 14 Dec 2026 18:33:28 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d9f/live/b7a7a120-f7df-11f1-82c2-513f66e982ef.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why McBurnie got yellow card for mask celebration - and Crooks didn't]]></title>
+            <description><![CDATA[Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo#8</guid>
+            <pubDate>Tue, 15 Dec 2026 12:08:58 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ce/live/02cdc600-f878-11f1-8602-43a0ec90194e.jpg"/>
         </item>
         <item>
             <title><![CDATA[Resilient Rangers end trophy famine - now they hope feast will follow]]></title>
@@ -461,6 +437,14 @@
             <media:thumbnail url="https://ichef.bbci.co.uk/images/ic/480xn/p0p7bkxk.png"/>
         </item>
         <item>
+            <title><![CDATA[Vrancken demands 'top level' as Hearts enter defining four days]]></title>
+            <description><![CDATA[Wouter Vrancken urges Hearts to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially season-defining four-day spell.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo#14</guid>
+            <pubDate>Wed, 16 Dec 2026 19:54:15 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5448/live/036cbe10-f989-11f1-8ec8-a5714a53bc30.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[O'Neill cited by SFA over criticism of referee in Hearts defeat]]></title>
             <description><![CDATA[Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -509,20 +493,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9941/live/54cc45a0-f8ad-11f1-94a5-a7bbb50a8a75.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Elvis quits Dundee: Who could replace him?]]></title>
-            <description><![CDATA[Steven Pressley quits Dundee, but which Scottish Premiership boss is next?]]></description>
-            <link>https://www.bbc.co.uk/sounds/play/p0pthpm5?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pthpm5#14</guid>
-            <pubDate>Wed, 16 Dec 2026 08:00:00 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0pthpy9.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Arsenal agree deal to appoint Cushing as manager]]></title>
-            <description><![CDATA[Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.]]></description>
-            <link>https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#15</guid>
-            <pubDate>Wed, 16 Dec 2026 17:22:44 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg"/>
+            <title><![CDATA[Why Arsenal & Man City enter play-offs without fear]]></title>
+            <description><![CDATA[Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo#15</guid>
+            <pubDate>Thu, 17 Dec 2026 00:20:59 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab5/live/3fdd3680-f9a8-11f1-83aa-1be806eb3ef7.png"/>
         </item>
         <item>
             <title><![CDATA['A lot of confusion' - why isn't Earps starting for London City?]]></title>
@@ -533,28 +509,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63e5/live/d001b810-f7de-11f1-a11e-7d1d67700488.jpg"/>
         </item>
         <item>
-            <title><![CDATA[The English coaches set to battle the Lionesses in Brazil]]></title>
-            <description><![CDATA[When the Lionesses head to the 2027 Women's World Cup next summer, there will be four Englishwomen hoping to beat them to the title. ]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko#15</guid>
-            <pubDate>Mon, 14 Dec 2026 08:00:26 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a2da/live/03dbdac0-f6f0-11f1-bab2-215405a6a43f.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Chawinga voted BBC Women's Footballer of the Year]]></title>
-            <description><![CDATA[Kansas City Current and Malawi forward Temwa Chawinga is voted BBC World Service Women's Footballer of the Year 2026.]]></description>
-            <link>https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo#15</guid>
-            <pubDate>Sun, 13 Dec 2026 18:35:22 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/816f/live/245642e0-f6e6-11f1-a177-cdd300155b36.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ipswich rue 'harsh' red card after Women's FA Cup exit]]></title>
-            <description><![CDATA[Ipswich boss David Wright believes the "special bond" among his squad will enable them to bounce back quickly from a heartbreaking Women's FA Cup loss.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cr78203gn69go?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cr78203gn69go#15</guid>
-            <pubDate>Mon, 14 Dec 2026 11:12:28 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ad3/live/9c51db60-f7a9-11f1-893c-dd3a831d0b88.jpg"/>
+            <title><![CDATA[Arsenal agree deal to appoint Cushing as manager]]></title>
+            <description><![CDATA[Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.]]></description>
+            <link>https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#15</guid>
+            <pubDate>Wed, 16 Dec 2026 17:22:44 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg"/>
         </item>
         <item>
             <title><![CDATA[Champions League jeopardy - Women's Football Weekly podcast]]></title>
