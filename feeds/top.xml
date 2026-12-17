@@ -9,29 +9,21 @@
             <link>https://www.bbc.co.uk/news</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 18:58:47 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 22:41:37 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
         <item>
-            <title><![CDATA[Watch: Key measures in Burnham's 10-year plan]]></title>
-            <description><![CDATA[The BBC's chief political correspondent Henry Zeffman explains what some of the key measures of the 10-year plan are.]]></description>
-            <link>https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cm4gnnk650xgo#1</guid>
-            <pubDate>Thu, 17 Dec 2026 14:49:02 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/abfc/live/4853de70-fa36-11f1-857b-116d6e26972c.jpg"/>
+            <title><![CDATA[House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details]]></title>
+            <description><![CDATA[The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c50mddrpy3j4o#1</guid>
+            <pubDate>Thu, 17 Dec 2026 20:47:12 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Housing, health and welfare: BBC reporters on what PM's plan means for you]]></title>
-            <description><![CDATA[Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmp866zy9ydjo#1</guid>
-            <pubDate>Thu, 17 Dec 2026 17:26:57 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[What's in the prime minister's 10-year plan?]]></title>
+            <title><![CDATA[What's in the prime minister's plan?]]></title>
             <description><![CDATA[The prime minister's plan claims to create a "clear vision" for the UK, with announcements on housing, transport and water.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cry866qv85q1o#1</guid>
@@ -39,36 +31,26 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/fe74ac80-fa21-11f1-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Does Andy Burnham's 10-year plan add up?]]></title>
-            <description><![CDATA[BBC Verify shows the government has laid out how will pay for parts of the plan - but major gaps remain.
-
-]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwvg22nvemm7o#1</guid>
-            <pubDate>Thu, 17 Dec 2026 17:14:37 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/15ce/live/e8e64570-fa32-11f1-857b-116d6e26972c.jpg"/>
+            <title><![CDATA[New Epstein files bill becomes law after US Congress overrides Trump veto]]></title>
+            <description><![CDATA[The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo#1</guid>
+            <pubDate>Thu, 17 Dec 2026 22:21:37 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"/>
         </item>
         <item>
-            <title><![CDATA[What is the House of Lords and how is Andy Burnham proposing to change it?]]></title>
-            <description><![CDATA[The unelected second chamber contains almost 800 members and would be reformed under the prime minister's 10-year plan.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw33gg677lxno#1</guid>
-            <pubDate>Thu, 17 Dec 2026 17:48:25 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0be/live/9b88a7e0-fa2e-11f1-89f2-4ff09550d950.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Watch: What's next for Trump after the House overrides his Epstein veto?]]></title>
-            <description><![CDATA[The US House of Representatives has voted 415-5 to block President Donald Trump's veto of a bill to release more Epstein files. The BBC's North America editor Sarah Smith explains.]]></description>
-            <link>https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo#2</guid>
-            <pubDate>Thu, 17 Dec 2026 17:48:48 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd5d/live/7360ad90-fa41-11f1-83aa-1be806eb3ef7.jpg"/>
+            <title><![CDATA[Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again]]></title>
+            <description><![CDATA[The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o#1</guid>
+            <pubDate>Thu, 17 Dec 2026 18:26:09 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"/>
         </item>
         <item>
             <title><![CDATA[How MI5 stopped an Iran 'assassination' plot in London]]></title>
             <description><![CDATA[Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were convicted of assisting Iran's Islamic Revolutionary Guard Corps in the UK. ]]></description>
             <link>https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqz0kvd457r4o#2</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqz0kvd457r4o#1</guid>
             <pubDate>Thu, 17 Dec 2026 18:28:09 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/066a/live/44ec2690-fa2f-11f1-83aa-1be806eb3ef7.png"/>
         </item>
@@ -76,7 +58,7 @@
             <title><![CDATA[Medical experts submit new report to challenge Letby appeal evidence]]></title>
             <description><![CDATA[The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo#2</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo#1</guid>
             <pubDate>Thu, 17 Dec 2026 15:52:53 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/deba/live/55d32ad0-fa0c-11f1-9bd3-41cc38a77406.jpg"/>
         </item>
@@ -84,7 +66,7 @@
             <title><![CDATA[Flu warning ahead of Christmas parties ]]></title>
             <description><![CDATA[Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjn500kqv4l5o#2</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjn500kqv4l5o#1</guid>
             <pubDate>Thu, 17 Dec 2026 13:38:04 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae4f/live/78ffeda0-fa42-11f1-857b-116d6e26972c.jpg"/>
         </item>
@@ -92,7 +74,7 @@
             <title><![CDATA[Five countries first to receive cash from UN loss and damage climate fund]]></title>
             <description><![CDATA[Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.]]></description>
             <link>https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c699eeg377vgo#2</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c699eeg377vgo#1</guid>
             <pubDate>Thu, 17 Dec 2026 16:38:34 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg"/>
         </item>
@@ -100,49 +82,67 @@
             <title><![CDATA[Fiona Harvey denies antisemitic harassment of lawyer]]></title>
             <description><![CDATA[Fiona Harvey has pleaded not guilty to racially and religiously motivated harrassment.]]></description>
             <link>https://www.bbc.co.uk/news/articles/c38x00rw0qvxo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c38x00rw0qvxo#2</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c38x00rw0qvxo#1</guid>
             <pubDate>Thu, 17 Dec 2026 17:21:41 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27b2/live/ffcb0500-fa32-11f1-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
-            <title><![CDATA[US population grows at lowest rate since records began, as more people leave than enter]]></title>
-            <description><![CDATA[New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown. ]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq4gnn299rddo#2</guid>
-            <pubDate>Thu, 17 Dec 2026 16:27:47 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4eb7/live/ddd8b700-fa49-11f1-b462-6bbda1ac84cb.jpg"/>
+            <title><![CDATA[Medics viewed tiger attack victim's body without permission, inquest told]]></title>
+            <description><![CDATA[William Chapman, 24, was killed after climbing into a tiger enclosure at Yorkshire Wildlife Park.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo#1</guid>
+            <pubDate>Thu, 17 Dec 2026 20:27:27 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64bb/live/ba74d110-fa33-11f1-9ac5-d55a3ed42023.jpg"/>
         </item>
         <item>
             <title><![CDATA[Sicily to offer €500 a month to stop young people leaving]]></title>
             <description><![CDATA[The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmp3vvkwred1o#2</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmp3vvkwred1o#1</guid>
             <pubDate>Thu, 17 Dec 2026 15:54:00 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Interest rates held at 4% in knife-edge vote but February rise possible]]></title>
-            <description><![CDATA[The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#2</guid>
-            <pubDate>Thu, 17 Dec 2026 15:34:08 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg"/>
+            <title><![CDATA[British equestrian stars 'blindsided' by Brisbane 2032 decision]]></title>
+            <description><![CDATA[British equestrian stars tell BBC Sport they are "worried" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics.]]></description>
+            <link>https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno#1</guid>
+            <pubDate>Thu, 17 Dec 2026 19:25:59 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b206/live/5a1590d0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Poundland rescued in last-minute deal that will save more than 10,000 jobs]]></title>
-            <description><![CDATA[The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo#2</guid>
-            <pubDate>Thu, 17 Dec 2026 14:04:59 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg"/>
+            <title><![CDATA[Watch: Plans to abolish the House of Lords prompts Palace statement]]></title>
+            <description><![CDATA[The BBC understands the prime minister shared his plans for the House of Lords with Buckingham Palace earlier this week.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c6rrggn0g2kwo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c6rrggn0g2kwo#2</guid>
+            <pubDate>Thu, 17 Dec 2026 19:56:50 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c13f/live/80ea5860-fa52-11f1-8842-a7f17367fb32.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Alleged targeting of Algerians by British Transport Police investigated]]></title>
-            <description><![CDATA[Sergeants allegedly told officers to target Algerians for stop and search, the police watchdog says.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cwr7gg02x2m7o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwr7gg02x2m7o#2</guid>
-            <pubDate>Thu, 17 Dec 2026 14:59:10 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3bb/live/cc12fb50-957e-11f1-b2ab-0dd01740f9f6.png"/>
+            <title><![CDATA[Housing, health and welfare: BBC reporters on what PM's plan means for you]]></title>
+            <description><![CDATA[Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmp866zy9ydjo#2</guid>
+            <pubDate>Thu, 17 Dec 2026 17:26:57 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Does Andy Burnham's 10-year plan add up?]]></title>
+            <description><![CDATA[BBC Verify shows the government has laid out how will pay for parts of the plan - but major gaps remain.
+
+]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwvg22nvemm7o#2</guid>
+            <pubDate>Thu, 17 Dec 2026 17:14:37 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/15ce/live/e8e64570-fa32-11f1-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[What is the House of Lords and how is Andy Burnham proposing to change it?]]></title>
+            <description><![CDATA[The unelected second chamber contains almost 800 members and would be reformed under the prime minister's 10-year plan.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw33gg677lxno#2</guid>
+            <pubDate>Thu, 17 Dec 2026 17:48:25 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0be/live/9b88a7e0-fa2e-11f1-89f2-4ff09550d950.jpg"/>
         </item>
         <item>
             <title><![CDATA[Britain's tap water is overwhelmingly safe. So why are some people worried?]]></title>
@@ -201,60 +201,60 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d89/live/6d9ae140-fa15-11f1-83aa-1be806eb3ef7.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Avengers director tells fans to 'form your own opinions' following poor reviews]]></title>
-            <description><![CDATA[Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a "safe movie".]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o#5</guid>
-            <pubDate>Thu, 17 Dec 2026 12:17:37 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20d3/live/f4caca90-fa29-11f1-83aa-1be806eb3ef7.jpg"/>
+            <title><![CDATA[Two men charged as Spurs' Udogie allegedly threatened with gun]]></title>
+            <description><![CDATA[A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun. ]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cr894483je4eo#5</guid>
+            <pubDate>Thu, 17 Dec 2026 19:24:16 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b055/live/14b52e40-fa4d-11f1-9e1b-4d8e13ed65dd.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Key moments: Lutnick grilled in Senate over Nvidia chips]]></title>
-            <description><![CDATA[US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.]]></description>
-            <link>https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c5dj118z222eo#5</guid>
-            <pubDate>Thu, 17 Dec 2026 18:36:14 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8333/live/5b84fc20-fa47-11f1-b462-6bbda1ac84cb.jpg"/>
+            <title><![CDATA[Judge orders release of girl, 15, arrested after fatal New York subway attack]]></title>
+            <description><![CDATA[The 15-year-old girl was one of three teenagers charged in connection with the fatal beating of chef Jacky Liang aboard a New York City subway train.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o#5</guid>
+            <pubDate>Thu, 17 Dec 2026 21:51:51 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ffe/live/86e464d0-fa62-11f1-8fdb-85c4c29a2888.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Pilots were warned of bad weather before fatal Florida jet crash]]></title>
-            <description><![CDATA[A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c51k99vy4dgjo#5</guid>
-            <pubDate>Thu, 17 Dec 2026 13:52:29 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92d8/live/95e82af0-fa0f-11f1-9bd3-41cc38a77406.jpg"/>
+            <title><![CDATA[Mahmood says deportation plan 'totally different' to Rwanda scheme]]></title>
+            <description><![CDATA[The government is aiming to remove foreign national offenders who cannot be deported to their country of origin.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo#5</guid>
+            <pubDate>Thu, 17 Dec 2026 18:43:37 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/870d/live/4302f430-fa2f-11f1-89f2-4ff09550d950.png"/>
         </item>
         <item>
-            <title><![CDATA[Counter-terror police investigate email threats to mosques and Islamic schools]]></title>
-            <description><![CDATA[The Met said the messages were designed to cause alarm but there was nothing initially to suggest the threats were credible or real.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6gree49gg9ro?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6gree49gg9ro#5</guid>
-            <pubDate>Thu, 17 Dec 2026 17:31:04 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd3d/live/b2badb70-fa3f-11f1-9bf3-3358e77b22d3.jpg"/>
+            <title><![CDATA[Interest rates held at 4% in knife-edge vote but February rise possible]]></title>
+            <description><![CDATA[The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#5</guid>
+            <pubDate>Thu, 17 Dec 2026 15:34:08 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Fly-tippers dump 400 tonnes of waste in woodland]]></title>
-            <description><![CDATA[Seventy-five fridges and 45 mattresses were found among the junk left on private land in Redbridge.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c5zjrr4rdm4ro?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c5zjrr4rdm4ro#5</guid>
-            <pubDate>Thu, 17 Dec 2026 13:11:11 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b65/live/0d5c3540-fa15-11f1-837e-c9a263082d10.png"/>
+            <title><![CDATA[Alleged targeting of Algerians by British Transport Police investigated]]></title>
+            <description><![CDATA[Sergeants allegedly told officers to target Algerians for stop and search, the police watchdog says.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwr7gg02x2m7o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwr7gg02x2m7o#5</guid>
+            <pubDate>Thu, 17 Dec 2026 14:59:10 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3bb/live/cc12fb50-957e-11f1-b2ab-0dd01740f9f6.png"/>
         </item>
         <item>
-            <title><![CDATA[Live Aid promoter Harvey Goldsmith dies aged 80]]></title>
-            <description><![CDATA[One of the UK's leading gig promoters, he also worked with the Rolling Stones and Led Zeppelin.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cme3ddj71l04o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cme3ddj71l04o#5</guid>
-            <pubDate>Thu, 17 Dec 2026 14:33:15 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1198/live/ba3b4b80-fa28-11f1-89f2-4ff09550d950.jpg"/>
+            <title><![CDATA[Poundland rescued in last-minute deal that will save more than 10,000 jobs]]></title>
+            <description><![CDATA[The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo#5</guid>
+            <pubDate>Thu, 17 Dec 2026 14:04:59 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Teacher fined for taping children's mouths in Swedish preschool class]]></title>
-            <description><![CDATA[The teacher was also found to have placed sticky notes on two of the children’s foreheads.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6vg229zdqk1o#5</guid>
-            <pubDate>Thu, 17 Dec 2026 12:55:51 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ace/live/2a1d1b00-fa0f-11f1-9bd3-41cc38a77406.jpg"/>
+            <title><![CDATA[US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing]]></title>
+            <description><![CDATA[The US commerce secretary said senators were citing "fake news" while one Republican told him: "You're hurting your country."]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#5</guid>
+            <pubDate>Thu, 17 Dec 2026 21:20:29 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"/>
         </item>
         <item>
             <title><![CDATA[Download now]]></title>
@@ -289,62 +289,36 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b62e/live/892a1fa0-f7b0-11f1-8195-9b194497d3ab.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Nortje derails England's solid start to Fleming era]]></title>
-            <description><![CDATA[England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.]]></description>
-            <link>https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o#9</guid>
-            <pubDate>Thu, 17 Dec 2026 15:43:03 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36c2/live/4969ffd0-fa2a-11f1-89f2-4ff09550d950.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[McIlroy goes close to hole-in-one with putter]]></title>
-            <description><![CDATA[Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.]]></description>
-            <link>https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o#9</guid>
-            <pubDate>Thu, 17 Dec 2026 10:44:15 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5b/live/48571af0-fa03-11f1-8fa1-a54610e984de.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Fan protests, relegation fears -  Lazio are Serie A's surprise leaders]]></title>
-            <description><![CDATA[With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.
-
-]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko#9</guid>
-            <pubDate>Thu, 17 Dec 2026 16:29:22 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Bunting wins scrappy affair to reach round two]]></title>
-            <description><![CDATA[Stephen Bunting comes through a scrappy affair against Japan's Motomu Sakai to reach the second round of the PDC World Championship. ]]></description>
+            <title><![CDATA[Third seed Price knocked out of World Championship]]></title>
+            <description><![CDATA[Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.]]></description>
             <link>https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o#9</guid>
-            <pubDate>Thu, 17 Dec 2026 16:58:12 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/241c/live/1152abb0-fa34-11f1-83aa-1be806eb3ef7.jpg"/>
+            <pubDate>Thu, 17 Dec 2026 22:29:33 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7bc/live/0439ddc0-fa68-11f1-857b-116d6e26972c.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Smith poised to join Hearn's expanding rugby stable]]></title>
-            <description><![CDATA[England fly-half Fin Smith is set to join Eddie Hearn's growing rugby roster]]></description>
-            <link>https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo#9</guid>
-            <pubDate>Thu, 17 Dec 2026 13:17:33 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a52d/live/ca00cda0-fa1a-11f1-a380-ff5aea4ad335.jpg"/>
+            <title><![CDATA[How debutant Tribe seized the day in the Bullring]]></title>
+            <description><![CDATA[In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.]]></description>
+            <link>https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo#9</guid>
+            <pubDate>Thu, 17 Dec 2026 19:32:40 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16c2/live/10ef85a0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Ex-England star Ince charged with assaulting police officer]]></title>
-            <description><![CDATA[The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm78224qvzq5o#9</guid>
-            <pubDate>Thu, 17 Dec 2026 15:31:35 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea23/live/70483a10-fa2d-11f1-89f2-4ff09550d950.jpg"/>
+            <title><![CDATA[Man City to face Everton, Liverpool land Palace in EFL Cup semis]]></title>
+            <description><![CDATA[Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o#9</guid>
+            <pubDate>Thu, 17 Dec 2026 22:30:26 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Talksport apologises for Nicholas' suicide remark]]></title>
-            <description><![CDATA[Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.]]></description>
-            <link>https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o#9</guid>
-            <pubDate>Thu, 17 Dec 2026 13:17:53 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7313/live/943147a0-fa19-11f1-a380-ff5aea4ad335.jpg"/>
+            <title><![CDATA[British equestrian stars 'blindsided' by Brisbane 2032 decision]]></title>
+            <description><![CDATA[British equestrian stars tell BBC Sport they are "worried" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics.]]></description>
+            <link>https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno#9</guid>
+            <pubDate>Thu, 17 Dec 2026 19:25:59 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b206/live/5a1590d0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg"/>
         </item>
     </channel>
 </rss>
