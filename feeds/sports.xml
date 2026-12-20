@@ -9,7 +9,7 @@
             <link>https://www.bbc.co.uk/sport/football</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 02:04:47 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 08:02:49 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/sport/football/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
@@ -58,6 +58,14 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89dd/live/e8172b20-fbde-11f1-857b-116d6e26972c.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Man Utd's January signings need 'mentality for a relegation battle']]></title>
+            <description><![CDATA[Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do#1</guid>
+            <pubDate>Sun, 20 Dec 2026 06:37:35 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Pochettino was once his 'protection', now Arteta is the benchmark]]></title>
             <description><![CDATA[Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -88,6 +96,22 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o#1</guid>
             <pubDate>Sat, 19 Dec 2026 23:57:30 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ee7/live/2ab143f0-fbec-11f1-8dc0-6d86132c68dd.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Who am I? Plus today's other quizzes]]></title>
+            <description><![CDATA[Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o#1</guid>
+            <pubDate>Sun, 20 Dec 2026 07:02:56 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Why Real Madrid are thriving in Europe but stumbling in La Liga]]></title>
+            <description><![CDATA[Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo#1</guid>
+            <pubDate>Sun, 20 Dec 2026 07:45:20 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a92/live/2961ca70-fbf5-11f1-ab31-c5e803a2e951.jpg"/>
         </item>
         <item>
             <title><![CDATA[Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs]]></title>
@@ -199,22 +223,6 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75bf/live/d6961e80-fbb9-11f1-8aa7-cd9aa2e3332e.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Fernandez v Cherki - Man City's revolving door at number 10]]></title>
-            <description><![CDATA[BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo#4</guid>
-            <pubDate>Sat, 19 Dec 2026 07:39:44 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ebe/live/1be53bb0-faf7-11f1-80c4-a99833a66197.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Do Celtic face goalkeeping conundrum for critical spell?]]></title>
-            <description><![CDATA[With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo#4</guid>
-            <pubDate>Sat, 19 Dec 2026 09:40:07 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cec/live/e1c66f00-f964-11f1-86f1-6bc2a33d8627.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Sutton's predictions v Mr Blobby & The Wild Things]]></title>
             <description><![CDATA[BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -223,21 +231,28 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78ae/live/1f0aba90-f976-11f1-857b-116d6e26972c.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Fernandez v Cherki - Man City's revolving door at number 10]]></title>
+            <description><![CDATA[BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo#6</guid>
+            <pubDate>Sat, 19 Dec 2026 07:39:44 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ebe/live/1be53bb0-faf7-11f1-80c4-a99833a66197.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Do Celtic face goalkeeping conundrum for critical spell?]]></title>
+            <description><![CDATA[With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo#6</guid>
+            <pubDate>Sat, 19 Dec 2026 09:40:07 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cec/live/e1c66f00-f964-11f1-86f1-6bc2a33d8627.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Door 'even more closed' on Endrick exit - Mourinho]]></title>
             <description><![CDATA[Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no#6</guid>
             <pubDate>Sat, 19 Dec 2026 11:42:40 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f69/live/1e3fde30-fb9f-11f1-884f-fddda5f6509e.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The people in football with a mission to save lives]]></title>
-            <description><![CDATA[This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign. 
- ]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo#6</guid>
-            <pubDate>Sat, 19 Dec 2026 06:18:18 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c321/live/735f3070-f8a0-11f1-bf9a-b5a2f62eb40e.png"/>
         </item>
         <item>
             <title><![CDATA[Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi]]></title>
@@ -283,12 +298,13 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56b5/live/9b11be90-fafc-11f1-83aa-1be806eb3ef7.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Why the Scottish Premiership is Europe's most entertaining league]]></title>
-            <description><![CDATA[BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o#9</guid>
-            <pubDate>Fri, 18 Dec 2026 10:04:51 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8038/live/733ae7c0-f86d-11f1-8195-9b194497d3ab.png"/>
+            <title><![CDATA[The people in football with a mission to save lives]]></title>
+            <description><![CDATA[This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign. 
+ ]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo#9</guid>
+            <pubDate>Sat, 19 Dec 2026 06:18:18 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c321/live/735f3070-f8a0-11f1-bf9a-b5a2f62eb40e.png"/>
         </item>
         <item>
             <title><![CDATA[Fan protests, relegation fears - Lazio are Serie A's surprise leaders]]></title>
@@ -433,6 +449,14 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o#15</guid>
             <pubDate>Sat, 19 Dec 2026 18:49:48 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75bf/live/d6961e80-fbb9-11f1-8aa7-cd9aa2e3332e.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['Celtic would want to recoup fee to sell Hassan' - gossip]]></title>
+            <description><![CDATA[Celtic will reportedly only sell Haissem Hassan if they recoup his transfer fee, while Ryan Gauld reveals his illness before captaining Vancouver Whitecaps to cup glory.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c9772703k6pgo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c9772703k6pgo#15</guid>
+            <pubDate>Sun, 20 Dec 2026 07:42:48 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ad2/live/97403b50-fc48-11f1-857b-116d6e26972c.png"/>
         </item>
         <item>
             <title><![CDATA[Do Celtic face goalkeeping conundrum for critical spell?]]></title>
