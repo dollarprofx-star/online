@@ -9,7 +9,7 @@
             <link>https://www.bbc.co.uk/news/world</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 23:10:09 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 03:53:48 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/world/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
@@ -19,7 +19,7 @@
             <description><![CDATA[Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.]]></description>
             <link>https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#0</guid>
-            <pubDate>Mon, 21 Dec 2026 22:52:24 GMT</pubDate>
+            <pubDate>Tue, 22 Dec 2026 01:35:15 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"/>
         </item>
         <item>
@@ -69,6 +69,14 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6reed4zxn88o#0</guid>
             <pubDate>Mon, 21 Dec 2026 16:47:35 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why Canada is asking citizens to keep cash on hand]]></title>
+            <description><![CDATA[New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm3eejk80n51o#1</guid>
+            <pubDate>Mon, 21 Dec 2026 23:02:47 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg"/>
         </item>
         <item>
             <title><![CDATA[OpenAI shuts down AI model after it created virtual world for 'wedding']]></title>
@@ -147,8 +155,8 @@
             <description><![CDATA[More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq6228l377mdo#1</guid>
-            <pubDate>Mon, 21 Dec 2026 19:12:03 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg"/>
+            <pubDate>Tue, 22 Dec 2026 03:36:05 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e11e/live/72fe1520-fdb8-11f1-8746-d5eb850fe69a.jpg"/>
         </item>
         <item>
             <title><![CDATA[Tens of thousands of Hezbollah supporters stage mass protest in central Beirut]]></title>
@@ -263,7 +271,15 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Many at Stanford want to know why a  student charged with rape returned to class]]></title>
+            <title><![CDATA[Hydropower project threatens one of India's richest biodiversity hotspots]]></title>
+            <description><![CDATA[A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqkgr84npymno#3</guid>
+            <pubDate>Mon, 21 Dec 2026 23:06:49 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Many at Stanford want to know why a student charged with rape returned to class]]></title>
             <description><![CDATA[It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo#3</guid>
@@ -293,14 +309,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwgklldrp8lko#3</guid>
             <pubDate>Sat, 19 Dec 2026 23:05:29 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[This family share a home with young offenders - and say it's tougher than regular prison]]></title>
-            <description><![CDATA[Can some young men be stopped from reoffending if they experience family life rather than prison life?]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjy5x549lenro#3</guid>
-            <pubDate>Sun, 20 Dec 2026 00:49:44 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png"/>
         </item>
     </channel>
 </rss>
