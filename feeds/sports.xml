@@ -9,11 +9,19 @@
             <link>https://www.bbc.co.uk/sport/football</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 00:48:09 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 06:54:44 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/sport/football/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
+        <item>
+            <title><![CDATA[The reasons behind Liverpool's curious running stats]]></title>
+            <description><![CDATA[Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no#0</guid>
+            <pubDate>Sat, 26 Dec 2026 06:25:23 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg"/>
+        </item>
         <item>
             <title><![CDATA[66 goals in 10 games - the most remarkable day in English football history?]]></title>
             <description><![CDATA[If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.]]></description>
@@ -21,6 +29,22 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo#0</guid>
             <pubDate>Fri, 25 Dec 2026 12:02:24 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Unlicensed betting sponsors to be banned from Premier League]]></title>
+            <description><![CDATA[Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo#0</guid>
+            <pubDate>Sat, 26 Dec 2026 06:07:10 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Who am I? Plus today's other quizzes]]></title>
+            <description><![CDATA[Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cm7448219y40o#0</guid>
+            <pubDate>Sat, 26 Dec 2026 06:27:25 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"/>
         </item>
         <item>
             <title><![CDATA[Who will be football's winners and losers in 2027? BBC Sport predictions]]></title>
@@ -55,6 +79,14 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Quiz: Can you guess our EFL festive footballers XI?]]></title>
+            <description><![CDATA[Can you guess our EFL Festive Footballer XI?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo#0</guid>
+            <pubDate>Thu, 24 Dec 2026 12:12:02 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/955e/live/862ea090-fd5b-11f1-bba1-1dc7aaef0ea9.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Norwich appoint Tomasson head coach in Clement's absence]]></title>
             <description><![CDATA[Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&amp;at_campaign=rss</link>
@@ -77,38 +109,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o#0</guid>
             <pubDate>Thu, 24 Dec 2026 07:57:18 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Liverpool favour Fajardo as new technical director]]></title>
-            <description><![CDATA[Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo#0</guid>
-            <pubDate>Thu, 24 Dec 2026 12:01:03 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report]]></title>
-            <description><![CDATA[Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cq39g92mypero#0</guid>
-            <pubDate>Thu, 24 Dec 2026 15:38:55 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png"/>
-        </item>
-        <item>
-            <title><![CDATA[EFL preview: Boro going up? McClaren going down?]]></title>
-            <description><![CDATA[BBC Sport picks five key talking points from the EFL for Boxing Day.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o#0</guid>
-            <pubDate>Thu, 24 Dec 2026 08:26:09 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d341/live/1813cff0-feea-11f1-857b-116d6e26972c.png"/>
-        </item>
-        <item>
-            <title><![CDATA[Arsenal back in for Vinicius Jr - Friday's gossip]]></title>
-            <description><![CDATA[Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more. ]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o#0</guid>
-            <pubDate>Thu, 24 Dec 2026 18:59:18 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png"/>
         </item>
         <item>
             <title><![CDATA[The country that doesn't play football... yet]]></title>
@@ -191,6 +191,38 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04ca/live/e0721ca0-9f9e-11f1-aed2-8d6da8d75094.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report]]></title>
+            <description><![CDATA[Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cq39g92mypero#2</guid>
+            <pubDate>Thu, 24 Dec 2026 15:38:55 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png"/>
+        </item>
+        <item>
+            <title><![CDATA[EFL preview: Boro going up? McClaren going down?]]></title>
+            <description><![CDATA[BBC Sport picks five key talking points from the EFL for Boxing Day.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o#2</guid>
+            <pubDate>Thu, 24 Dec 2026 08:26:09 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d341/live/1813cff0-feea-11f1-857b-116d6e26972c.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Liverpool favour Fajardo as new technical director]]></title>
+            <description><![CDATA[Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo#2</guid>
+            <pubDate>Thu, 24 Dec 2026 12:01:03 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Arsenal back in for Vinicius Jr - Friday's gossip]]></title>
+            <description><![CDATA[Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more. ]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o#2</guid>
+            <pubDate>Thu, 24 Dec 2026 18:59:18 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png"/>
+        </item>
+        <item>
             <title><![CDATA[Will you beat our mega football nicknames quiz?]]></title>
             <description><![CDATA[Do you know your Red Devils from your Saints? How about your Magpies from your Robins?]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/c4g4v4mm9r8o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -213,38 +245,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cm755l410g30o#2</guid>
             <pubDate>Thu, 24 Dec 2026 10:04:16 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57c3/live/28dd1e80-ff81-11f1-8061-f1fe7bbd3e63.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Quiz: Can you guess our EFL festive footballers XI?]]></title>
-            <description><![CDATA[Can you guess our EFL Festive Footballer XI?]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo#2</guid>
-            <pubDate>Thu, 24 Dec 2026 12:12:02 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/955e/live/862ea090-fd5b-11f1-bba1-1dc7aaef0ea9.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ronaldo scores 992nd goal as Al-Nassr win Super Cup]]></title>
-            <description><![CDATA[Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup. ]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o#2</guid>
-            <pubDate>Wed, 23 Dec 2026 19:20:34 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ex-midfielder Barton in prison for Christmas as bail refused]]></title>
-            <description><![CDATA[The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmn88je29wv5o#2</guid>
-            <pubDate>Wed, 23 Dec 2026 11:26:55 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/970e/live/eb1b6af0-326e-11f1-a16a-396ab9b34017.png"/>
-        </item>
-        <item>
-            <title><![CDATA[Who am I? Plus today's other quizzes]]></title>
-            <description><![CDATA[Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo#2</guid>
-            <pubDate>Thu, 24 Dec 2026 06:22:07 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"/>
         </item>
         <item>
             <title><![CDATA[Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run]]></title>
@@ -298,6 +298,22 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29fa/live/266c59e0-fd42-11f1-846a-eb263a05727a.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Ronaldo scores 992nd goal as Al-Nassr win Super Cup]]></title>
+            <description><![CDATA[Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup. ]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o#4</guid>
+            <pubDate>Wed, 23 Dec 2026 19:20:34 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Ex-midfielder Barton in prison for Christmas as bail refused]]></title>
+            <description><![CDATA[The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmn88je29wv5o#4</guid>
+            <pubDate>Wed, 23 Dec 2026 11:26:55 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/970e/live/eb1b6af0-326e-11f1-a16a-396ab9b34017.png"/>
+        </item>
+        <item>
             <title><![CDATA[The lost art of nicknames, and why Brazilians are dropping them]]></title>
             <description><![CDATA[Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -330,10 +346,18 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Sunderland's Brobbey suffers 'significant' injury setback]]></title>
+            <description><![CDATA[Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a "significant" new injury that will delay his return to action.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo#6</guid>
+            <pubDate>Wed, 23 Dec 2026 15:53:52 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04a7/live/e2ffbca0-fee6-11f1-9f6b-0f12987c0a22.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Bolton defender Taylor charged with rape]]></title>
             <description><![CDATA[Defender Richard Taylor, 26, has been suspended by the club while an investigation continues.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmdxx93wrx37o#4</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmdxx93wrx37o#6</guid>
             <pubDate>Wed, 23 Dec 2026 12:40:52 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4838/live/0f736400-fecc-11f1-b462-6bbda1ac84cb.jpg"/>
         </item>
@@ -341,7 +365,7 @@
             <title><![CDATA[Rogers joins Bellingham in receiving council's highest honour]]></title>
             <description><![CDATA[Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cx988e1vrjreo#4</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cx988e1vrjreo#6</guid>
             <pubDate>Wed, 23 Dec 2026 21:40:37 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7102/live/a4324f80-ff16-11f1-aebd-79a7a320d3e1.jpg"/>
         </item>
@@ -349,17 +373,9 @@
             <title><![CDATA[Promes drug smuggling sentence extended]]></title>
             <description><![CDATA[Former Netherlands international Quincy Promes has his prison sentence for drug smuggling and aggravated assault extended to eight years - a six-month increase.]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo#4</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo#6</guid>
             <pubDate>Wed, 23 Dec 2026 15:32:59 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c234/live/3971e8b0-fedd-11f1-9964-5fae67907ab3.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Sunderland's Brobbey suffers 'significant' injury setback]]></title>
-            <description><![CDATA[Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a "significant" new injury that will delay his return to action.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo#6</guid>
-            <pubDate>Wed, 23 Dec 2026 15:53:52 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04a7/live/e2ffbca0-fee6-11f1-9f6b-0f12987c0a22.jpg"/>
         </item>
         <item>
             <title><![CDATA[Southampton have done enough talking - Scienza]]></title>
@@ -378,36 +394,12 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Ekitike, Bradley recovery 'slower than expected' - Iraola]]></title>
-            <description><![CDATA[Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o#6</guid>
-            <pubDate>Wed, 23 Dec 2026 15:34:40 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d0a/live/191aa7b0-fee1-11f1-9964-5fae67907ab3.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Palmer's mansion burgled as Chelsea played Villa]]></title>
-            <description><![CDATA[Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq4gg04z20xyo#6</guid>
-            <pubDate>Wed, 23 Dec 2026 15:58:56 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a11d/live/d62229c0-fea8-11f1-9254-ef00a0bb8b1e.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge]]></title>
             <description><![CDATA[Celtic will "robustly" defend manager Martin O'Neill against a "misjudged" charge for comments made following their defeat at Hearts.]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo#6</guid>
             <pubDate>Wed, 23 Dec 2026 15:07:09 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/203e/live/454169c0-fed5-11f1-83aa-1be806eb3ef7.png"/>
-        </item>
-        <item>
-            <title><![CDATA[McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks]]></title>
-            <description><![CDATA[Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o#6</guid>
-            <pubDate>Wed, 23 Dec 2026 11:14:22 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e3b/live/2dd72ee0-fec7-11f1-857b-116d6e26972c.png"/>
         </item>
         <item>
             <title><![CDATA['Beautifully made, calmly finished' - all the goals from WSL matchweek 13]]></title>
