@@ -9,7 +9,7 @@
             <link>https://www.bbc.co.uk/news/world</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 19:54:45 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 23:25:19 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/world/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
@@ -21,6 +21,14 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0</guid>
             <pubDate>Sun, 27 Dec 2026 17:51:10 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Serbia's student-led movement declares victory in presidential election]]></title>
+            <description><![CDATA[Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw2447qzr0vro#0</guid>
+            <pubDate>Sun, 27 Dec 2026 21:08:48 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"/>
         </item>
         <item>
             <title><![CDATA[US ambassador says Cuba's regime is 'shaky' as military activity draws attention]]></title>
@@ -43,7 +51,7 @@
             <description><![CDATA[At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq788x74yjz2o#0</guid>
-            <pubDate>Sun, 27 Dec 2026 18:18:37 GMT</pubDate>
+            <pubDate>Sun, 27 Dec 2026 22:37:54 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"/>
         </item>
         <item>
@@ -51,16 +59,8 @@
             <description><![CDATA[People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cv5yye85lrrro#0</guid>
-            <pubDate>Sun, 27 Dec 2026 15:37:15 GMT</pubDate>
+            <pubDate>Sun, 27 Dec 2026 21:55:31 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Scores injured as pro-Netanyahu protesters clash with Israeli police]]></title>
-            <description><![CDATA[Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c50mmvep8xwzo#0</guid>
-            <pubDate>Sun, 27 Dec 2026 09:13:58 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"/>
         </item>
         <item>
             <title><![CDATA[Historic Paris BHV department store closes after 170 years]]></title>
@@ -69,6 +69,14 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c60rrq5gnxpro#0</guid>
             <pubDate>Sun, 27 Dec 2026 16:09:39 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Scores injured as pro-Netanyahu protesters clash with Israeli police]]></title>
+            <description><![CDATA[Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c50mmvep8xwzo#1</guid>
+            <pubDate>Sun, 27 Dec 2026 09:13:58 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"/>
         </item>
         <item>
             <title><![CDATA[Two women killed by intercepted Houthi missile debris in Riyadh, officials say]]></title>
@@ -125,14 +133,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm700e9dg8xwo#1</guid>
             <pubDate>Sat, 26 Dec 2026 15:19:58 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire]]></title>
-            <description><![CDATA[His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#1</guid>
-            <pubDate>Sat, 26 Dec 2026 13:05:14 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg"/>
         </item>
         <item>
             <title><![CDATA[Astronauts complete six-hour spacewalk to fix faulty pump on ISS]]></title>
