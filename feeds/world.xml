@@ -9,17 +9,17 @@
             <link>https://www.bbc.co.uk/news/world</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 15:17:17 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 19:54:45 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/world/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
         <item>
-            <title><![CDATA[Funeral taking place for Hezbollah commander killed in Israeli strike]]></title>
+            <title><![CDATA[Funeral held for Hezbollah commander killed in Israeli strike]]></title>
             <description><![CDATA[It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0</guid>
-            <pubDate>Sun, 27 Dec 2026 12:53:59 GMT</pubDate>
+            <pubDate>Sun, 27 Dec 2026 17:51:10 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"/>
         </item>
         <item>
@@ -31,22 +31,6 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Scores injured as pro-Netanyahu protesters clash with Israeli police]]></title>
-            <description><![CDATA[Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c50mmvep8xwzo#0</guid>
-            <pubDate>Sun, 27 Dec 2026 09:13:58 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Two women killed by intercepted Houthi missile debris in Riyadh, officials say]]></title>
-            <description><![CDATA[The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmrllk3glgp1o#0</guid>
-            <pubDate>Sun, 27 Dec 2026 12:01:12 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[El Niño-linked heatwave in Bolivia kills 13, president says]]></title>
             <description><![CDATA[President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.]]></description>
             <link>https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&amp;at_campaign=rss</link>
@@ -56,27 +40,51 @@
         </item>
         <item>
             <title><![CDATA[Record Himalayan snow and rain raises threat of avalanches and landslides]]></title>
-            <description><![CDATA[At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.]]></description>
+            <description><![CDATA[At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq788x74yjz2o#0</guid>
-            <pubDate>Sun, 27 Dec 2026 15:04:29 GMT</pubDate>
+            <pubDate>Sun, 27 Dec 2026 18:18:37 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[More than 20 killed in crush at Cameroon stadium before Tiakola concert]]></title>
+            <description><![CDATA[People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cv5yye85lrrro#0</guid>
+            <pubDate>Sun, 27 Dec 2026 15:37:15 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Scores injured as pro-Netanyahu protesters clash with Israeli police]]></title>
+            <description><![CDATA[Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c50mmvep8xwzo#0</guid>
+            <pubDate>Sun, 27 Dec 2026 09:13:58 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Historic Paris BHV department store closes after 170 years]]></title>
+            <description><![CDATA[The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c60rrq5gnxpro#0</guid>
+            <pubDate>Sun, 27 Dec 2026 16:09:39 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Two women killed by intercepted Houthi missile debris in Riyadh, officials say]]></title>
+            <description><![CDATA[The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmrllk3glgp1o#1</guid>
+            <pubDate>Sun, 27 Dec 2026 12:01:12 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg"/>
         </item>
         <item>
             <title><![CDATA[Beirut flights to resume after street protests stopped air travel]]></title>
             <description><![CDATA[Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.]]></description>
             <link>https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6y44ped40gzo#0</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6y44ped40gzo#1</guid>
             <pubDate>Sun, 27 Dec 2026 09:18:03 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Nine people killed in crush at Cameroon stadium before Tiakola concert]]></title>
-            <description><![CDATA[People started pushing at the entrance of the venue, resulting in some falling and being trampled on.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cv5yye85lrrro#1</guid>
-            <pubDate>Sun, 27 Dec 2026 07:26:19 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"/>
         </item>
         <item>
             <title><![CDATA[Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria]]></title>
@@ -127,28 +135,20 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Japan's defence minister admits failures over soldier's death]]></title>
-            <description><![CDATA[The case of a young soldier allegedly beaten to death during a training session has shocked Japan.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwy88y54lv9jo#1</guid>
-            <pubDate>Sat, 26 Dec 2026 05:10:00 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg"/>
+            <title><![CDATA[Astronauts complete six-hour spacewalk to fix faulty pump on ISS]]></title>
+            <description><![CDATA[Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cm700qxlwqylo#2</guid>
+            <pubDate>Sun, 27 Dec 2026 19:07:14 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg"/>
         </item>
         <item>
-            <title><![CDATA[At least 14 elderly people killed in retirement home fire in Brazil]]></title>
-            <description><![CDATA[A number of others were rescued from the facility in the southern Santa Catarina state, officials say.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmy5530nvexxo#1</guid>
-            <pubDate>Sat, 26 Dec 2026 12:10:29 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Love Is Blind South Africa fuels debate over paying bride prices]]></title>
-            <description><![CDATA[While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6grrygj2ndwo#1</guid>
-            <pubDate>Sat, 26 Dec 2026 00:02:20 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2883/live/b458ef40-ffca-11f1-857b-116d6e26972c.png"/>
+            <title><![CDATA['This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession]]></title>
+            <description><![CDATA[The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo#2</guid>
+            <pubDate>Sun, 27 Dec 2026 16:40:24 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg"/>
         </item>
         <item>
             <title><![CDATA[Police use stun grenades and water cannon on Tel Aviv protesters]]></title>
@@ -165,23 +165,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c62kkdd52l3go#2</guid>
             <pubDate>Sat, 26 Dec 2026 23:06:43 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Watch: Landslide captured on CCTV in Indonesia]]></title>
-            <description><![CDATA[The landslide in the Mandeh area caused power outages and damage to roads and vehicles.]]></description>
-            <link>https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c32lldq57wppo#2</guid>
-            <pubDate>Sat, 26 Dec 2026 20:33:37 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA['The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians]]></title>
-            <description><![CDATA[A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.
-]]></description>
-            <link>https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c37004k7zk2ro#2</guid>
-            <pubDate>Thu, 24 Dec 2026 19:53:56 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg"/>
         </item>
         <item>
             <title><![CDATA[Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes]]></title>
