@@ -9,7 +9,7 @@
             <link>https://www.bbc.co.uk/sport/football</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 23:25:18 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 03:02:36 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/sport/football/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
@@ -55,7 +55,7 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Two wins and no clean sheets in nine - Arsenal keep giving title rivals hope]]></title>
+            <title><![CDATA[Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope]]></title>
             <description><![CDATA[Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/ck86634eg437o#1</guid>
@@ -77,6 +77,14 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro#1</guid>
             <pubDate>Sun, 27 Dec 2026 23:01:46 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Who has made Troy's Premier League team of the week?]]></title>
+            <description><![CDATA[After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko#1</guid>
+            <pubDate>Sun, 27 Dec 2026 23:56:04 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png"/>
         </item>
         <item>
             <title><![CDATA[Disasi defiant, Tzolis struggles - Palace v Arsenal ratings]]></title>
@@ -130,7 +138,7 @@
             <title><![CDATA[Another 'huge mistake' - even Maresca says Donnarumma may need rest]]></title>
             <description><![CDATA[Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.]]></description>
             <link>https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/cv366e94dpn1o#1</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/cv366e94dpn1o#2</guid>
             <pubDate>Sat, 26 Dec 2026 23:41:23 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c483/live/55225190-0184-11f2-857b-116d6e26972c.jpg"/>
         </item>
@@ -165,14 +173,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo#2</guid>
             <pubDate>Sat, 26 Dec 2026 21:16:32 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Rooney says Moyes criticism is unfair, but can he survive latest slump?]]></title>
-            <description><![CDATA[Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo#2</guid>
-            <pubDate>Sat, 26 Dec 2026 19:22:15 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bce5/live/377beba0-017b-11f2-857b-116d6e26972c.jpg"/>
         </item>
         <item>
             <title><![CDATA[Arsenal goal was handball - Frank]]></title>
@@ -215,6 +215,14 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e535/live/1e04b5d0-0185-11f2-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Rooney says Moyes criticism is unfair, but can he survive latest slump?]]></title>
+            <description><![CDATA[Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo#4</guid>
+            <pubDate>Sat, 26 Dec 2026 19:22:15 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bce5/live/377beba0-017b-11f2-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
             <title><![CDATA['Absolute calamity' - where does Gruev rank in list of shocking own goals? ]]></title>
             <description><![CDATA[Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -229,14 +237,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo#4</guid>
             <pubDate>Sat, 26 Dec 2026 19:27:08 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a069/live/4c21fa10-0160-11f2-84f4-0511ec828f92.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Pochettino wants Man Utd players to ignore transfer rumours]]></title>
-            <description><![CDATA[Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his "office is open 24/7" if players are concerned about their futures.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o#4</guid>
-            <pubDate>Sat, 26 Dec 2026 18:55:02 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg"/>
         </item>
         <item>
             <title><![CDATA[Wide open title race & Ramsey decision - Aaron McLean's EFL takeaways]]></title>
