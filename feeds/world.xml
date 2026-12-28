@@ -9,17 +9,17 @@
             <link>https://www.bbc.co.uk/news/world</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 03:02:33 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 11:19:29 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/world/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
         <item>
             <title><![CDATA[Trump says he will not sign bill that puts tight limits on AI chip exports ]]></title>
-            <description><![CDATA[Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature. ]]></description>
+            <description><![CDATA[Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature. ]]></description>
             <link>https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo#0</guid>
-            <pubDate>Sun, 27 Dec 2026 22:57:46 GMT</pubDate>
+            <pubDate>Mon, 28 Dec 2026 08:29:23 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"/>
         </item>
         <item>
@@ -27,8 +27,8 @@
             <description><![CDATA[The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.]]></description>
             <link>https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6wyy9080x2mo#0</guid>
-            <pubDate>Mon, 28 Dec 2026 02:47:31 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg"/>
+            <pubDate>Mon, 28 Dec 2026 03:37:58 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"/>
         </item>
         <item>
             <title><![CDATA[Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles]]></title>
@@ -43,7 +43,7 @@
             <description><![CDATA[Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw2447qzr0vro#0</guid>
-            <pubDate>Sun, 27 Dec 2026 21:08:48 GMT</pubDate>
+            <pubDate>Mon, 28 Dec 2026 03:10:33 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"/>
         </item>
         <item>
@@ -58,15 +58,23 @@
             <title><![CDATA[Funeral held for Hezbollah commander killed in Israeli strike]]></title>
             <description><![CDATA[It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw5yy4l24873o#1</guid>
             <pubDate>Sun, 27 Dec 2026 17:51:10 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Japan executes man who stabbed 19 people in a care home]]></title>
+            <description><![CDATA[Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cv5yyewknr3go#1</guid>
+            <pubDate>Mon, 28 Dec 2026 07:15:27 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg"/>
         </item>
         <item>
             <title><![CDATA[El Niño-linked heatwave in Bolivia kills 13, president says]]></title>
             <description><![CDATA[President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.]]></description>
             <link>https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c3y0085rxvlko#0</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c3y0085rxvlko#1</guid>
             <pubDate>Sun, 27 Dec 2026 13:34:38 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"/>
         </item>
@@ -111,28 +119,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Beirut flights to resume after street protests stopped air travel]]></title>
-            <description><![CDATA[Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6y44ped40gzo#1</guid>
-            <pubDate>Sun, 27 Dec 2026 09:18:03 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC]]></title>
-            <description><![CDATA[The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there. ]]></description>
-            <link>https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/crz99gl7dpdzo#1</guid>
-            <pubDate>Sat, 26 Dec 2026 19:03:59 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return]]></title>
-            <description><![CDATA[Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return. ]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqrkk011ggjno#1</guid>
-            <pubDate>Sat, 26 Dec 2026 16:14:23 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bff6/live/8eaca4c0-01c9-11f2-a4e0-91bc7e36df38.jpg"/>
+            <title><![CDATA[Frank Gardner: Cuba strike 'hasn't come out of nowhere']]></title>
+            <description><![CDATA[In the hours before the attack, Cuba had accused the US of "dangerously" presenting the country as a security threat.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo#2</guid>
+            <pubDate>Mon, 28 Dec 2026 09:35:35 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af13/live/d16a2300-02a5-11f2-857b-116d6e26972c.jpg"/>
         </item>
         <item>
             <title><![CDATA[Astronauts complete six-hour spacewalk to fix faulty pump on ISS]]></title>
@@ -159,12 +151,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ece/live/4fb2e660-01cb-11f2-857b-116d6e26972c.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Watch: Korean food is disappearing across the country - the BBC cooks some to find out why]]></title>
-            <description><![CDATA[The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.]]></description>
-            <link>https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c62kkdd52l3go#2</guid>
-            <pubDate>Sat, 26 Dec 2026 23:06:43 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg"/>
+            <title><![CDATA[Why has the US struck Cuba and what do we know so far?]]></title>
+            <description><![CDATA[Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo#3</guid>
+            <pubDate>Mon, 28 Dec 2026 10:28:26 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"/>
         </item>
         <item>
             <title><![CDATA[Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes]]></title>
@@ -189,14 +181,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6x22n1gle1do#3</guid>
             <pubDate>Sat, 26 Dec 2026 02:46:24 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Why are tensions high between the US and Cuba right now?]]></title>
-            <description><![CDATA[A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6vggln8l99do#3</guid>
-            <pubDate>Sat, 26 Dec 2026 17:10:46 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"/>
         </item>
         <item>
             <title><![CDATA[The Nairobi roundabout home to 50 churches]]></title>
