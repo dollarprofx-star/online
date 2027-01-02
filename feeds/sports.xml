@@ -9,11 +9,19 @@
             <link>https://www.bbc.co.uk/sport/football</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 02 Jan 2027 06:30:05 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 13:58:57 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/sport/football/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
+        <item>
+            <title><![CDATA[Benitez appointed as Ipswich boss]]></title>
+            <description><![CDATA[Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o#0</guid>
+            <pubDate>Sat, 02 Jan 2027 12:48:39 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3756/live/f5434560-069f-11f2-b95c-3b742ce37f43.jpg"/>
+        </item>
         <item>
             <title><![CDATA[Moyes 'knows Everton DNA' - but can he stop their slump?]]></title>
             <description><![CDATA[Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?]]></description>
@@ -31,6 +39,22 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg"/>
         </item>
         <item>
+            <title><![CDATA['He is encouraged to ask to leave' - the disruption when clubs target your star player]]></title>
+            <description><![CDATA[Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o#0</guid>
+            <pubDate>Sat, 02 Jan 2027 09:26:07 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5abd/live/9def4000-0494-11f2-8bf9-a13e02a7407b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach]]></title>
+            <description><![CDATA[Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o#0</guid>
+            <pubDate>Sat, 02 Jan 2027 06:33:31 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Leeds beat struggling Everton to jump into top four]]></title>
             <description><![CDATA[Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.]]></description>
             <link>https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -39,60 +63,28 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Fleetwood fired Neal for 'discriminatory behaviour']]></title>
+            <description><![CDATA[League Two club Fleetwood Town say they sacked midfielder Harrison Neal for "alleged discriminatory behaviour".]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o#0</guid>
+            <pubDate>Sat, 02 Jan 2027 12:29:50 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33c/live/c3613e80-06a4-11f2-b95c-3b742ce37f43.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Ipswich reject Forest's bid for defender Davis]]></title>
+            <description><![CDATA[Ipswich Town reject Nottingham Forest's bid of more than £20m for defender Leif Davis.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo#0</guid>
+            <pubDate>Sat, 02 Jan 2027 11:11:40 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e68/live/b15d6e80-0699-11f2-b95c-3b742ce37f43.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Brazilian striker Sales, 24, dies after suffering head injury in training]]></title>
             <description><![CDATA[Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month. ]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no#0</guid>
             <pubDate>Fri, 01 Jan 2027 19:08:26 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Now not the time for Shaw and Maguire contract talks - Pochettino]]></title>
-            <description><![CDATA[Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo#0</guid>
-            <pubDate>Fri, 01 Jan 2027 15:44:39 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Key man Rice is Arsenal's 'thermostat', says Arteta]]></title>
-            <description><![CDATA[Arsenal manager Mikel Arteta says midfielder Declan Rice is the "thermostat" of the team. ]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo#0</guid>
-            <pubDate>Fri, 01 Jan 2027 23:17:56 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Eyeing top six & facing relegation at same time - the Premiership paradox]]></title>
-            <description><![CDATA[New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o#0</guid>
-            <pubDate>Fri, 01 Jan 2027 16:52:59 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[We discussed following legends - Maresca on Moyes chat]]></title>
-            <description><![CDATA[Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is "very difficult to do better" than predecessor Pep Guardiola.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o#0</guid>
-            <pubDate>Fri, 01 Jan 2027 12:50:54 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Man Utd's Quansah interest dismissed - Saturday's gossip]]></title>
-            <description><![CDATA[England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po#0</guid>
-            <pubDate>Fri, 01 Jan 2027 20:17:58 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png"/>
-        </item>
-        <item>
-            <title><![CDATA[The surprise contenders in Europe's top leagues]]></title>
-            <description><![CDATA[Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o#0</guid>
-            <pubDate>Fri, 01 Jan 2027 09:50:10 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg"/>
         </item>
         <item>
             <title><![CDATA[Everton have been in more difficult positions before - Moyes]]></title>
@@ -135,36 +127,60 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8284/live/1bb38e10-049f-11f2-857b-116d6e26972c.jpg"/>
         </item>
         <item>
-            <title><![CDATA[The men's footballers who could be on the move in January]]></title>
-            <description><![CDATA[BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmrllk63201no#2</guid>
-            <pubDate>Thu, 31 Dec 2026 19:07:30 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png"/>
+            <title><![CDATA[Man Utd's Quansah interest dismissed - Saturday's gossip]]></title>
+            <description><![CDATA[England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po#2</guid>
+            <pubDate>Fri, 01 Jan 2027 20:17:58 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png"/>
         </item>
         <item>
-            <title><![CDATA[Sutton's predictions v singer-songwriter & Spurs fan Nippa]]></title>
-            <description><![CDATA[BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do#2</guid>
-            <pubDate>Thu, 31 Dec 2026 15:32:45 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png"/>
+            <title><![CDATA[Key man Rice is Arsenal's 'thermostat', says Arteta]]></title>
+            <description><![CDATA[Arsenal manager Mikel Arteta says midfielder Declan Rice is the "thermostat" of the team. ]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo#2</guid>
+            <pubDate>Fri, 01 Jan 2027 23:17:56 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Real Madrid agree to sign Gabriel, 16, on three-year deal]]></title>
-            <description><![CDATA[Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro#2</guid>
-            <pubDate>Thu, 31 Dec 2026 16:28:02 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg"/>
+            <title><![CDATA[Eyeing top six & facing relegation at same time - the Premiership paradox]]></title>
+            <description><![CDATA[New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o#2</guid>
+            <pubDate>Fri, 01 Jan 2027 16:52:59 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Everton to open talks with Espanyol striker Fernandez]]></title>
-            <description><![CDATA[Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o#2</guid>
-            <pubDate>Thu, 31 Dec 2026 20:03:49 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg"/>
+            <title><![CDATA[Who am I? Plus today's other quizzes]]></title>
+            <description><![CDATA[Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo#2</guid>
+            <pubDate>Sat, 02 Jan 2027 06:37:08 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"/>
+        </item>
+        <item>
+            <title><![CDATA[We discussed following legends - Maresca on Moyes chat]]></title>
+            <description><![CDATA[Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is "very difficult to do better" than predecessor Pep Guardiola.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o#2</guid>
+            <pubDate>Fri, 01 Jan 2027 12:50:54 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The surprise contenders in Europe's top leagues]]></title>
+            <description><![CDATA[Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o#3</guid>
+            <pubDate>Fri, 01 Jan 2027 09:50:10 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Now not the time for Shaw and Maguire contract talks - Pochettino]]></title>
+            <description><![CDATA[Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo#3</guid>
+            <pubDate>Fri, 01 Jan 2027 15:44:39 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
             <title><![CDATA[Charlton sign former Brighton winger March]]></title>
@@ -175,28 +191,28 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cd/live/423a66c0-05e5-11f2-a858-81abf425c28e.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Transfer sagas and wonder kids - young players to watch in 2027]]></title>
-            <description><![CDATA[From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo#3</guid>
-            <pubDate>Thu, 31 Dec 2026 08:05:56 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png"/>
+            <title><![CDATA[The men's footballers who could be on the move in January]]></title>
+            <description><![CDATA[BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmrllk63201no#4</guid>
+            <pubDate>Thu, 31 Dec 2026 19:07:30 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png"/>
         </item>
         <item>
-            <title><![CDATA[Black football pioneer Stacey dies aged 82]]></title>
-            <description><![CDATA[Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo#4</guid>
-            <pubDate>Thu, 31 Dec 2026 19:48:17 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg"/>
+            <title><![CDATA[Sutton's predictions v singer-songwriter & Spurs fan Nippa]]></title>
+            <description><![CDATA[BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do#4</guid>
+            <pubDate>Thu, 31 Dec 2026 15:32:45 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png"/>
         </item>
         <item>
-            <title><![CDATA[Who am I? Plus today's other quizzes]]></title>
-            <description><![CDATA[Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o#4</guid>
-            <pubDate>Thu, 31 Dec 2026 06:29:03 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"/>
+            <title><![CDATA[Cesc Fabregas: Arsenal, Chelsea & his managerial ambitions]]></title>
+            <description><![CDATA[How was it leaving La Masia for London at 16, and where did he play his best football?]]></description>
+            <link>https://www.bbc.co.uk/sounds/play/p0pvfhf4?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/p0pvfhf4#4</guid>
+            <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0pvfhmv.jpg"/>
         </item>
         <item>
             <title><![CDATA[VAR is being ruined by the 'human' element - Lampard]]></title>
@@ -258,6 +274,14 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27c9/live/d7ce2fa0-03d8-11f2-857b-116d6e26972c.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Transfer sagas and wonder kids - young players to watch in 2027]]></title>
+            <description><![CDATA[From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo#8</guid>
+            <pubDate>Thu, 31 Dec 2026 08:05:56 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png"/>
+        </item>
+        <item>
             <title><![CDATA['Make or break' - Championship transfer window preview]]></title>
             <description><![CDATA[BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -288,14 +312,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o#8</guid>
             <pubDate>Wed, 30 Dec 2026 12:18:13 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d117/live/9ebe6e50-047d-11f2-b462-6bbda1ac84cb.png"/>
-        </item>
-        <item>
-            <title><![CDATA[How a South African teenager ended up playing with England's 1966 winners ]]></title>
-            <description><![CDATA[Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o#8</guid>
-            <pubDate>Wed, 30 Dec 2026 11:16:57 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b5f/live/4a319540-02e0-11f2-93fb-ad5532332e86.jpg"/>
         </item>
         <item>
             <title><![CDATA[Manager ins and outs - 2026-27]]></title>
@@ -458,6 +474,14 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Moyes 'knows Everton DNA' - but can he stop their slump?]]></title>
+            <description><![CDATA[Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o#15</guid>
+            <pubDate>Fri, 01 Jan 2027 23:51:39 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[When Scotland Met Boston]]></title>
             <description><![CDATA[Tartan Army tales from the World Cup. Cheers, beers and a match made in Massachusetts]]></description>
             <link>https://www.bbc.co.uk/iplayer/episode/m003621b?at_medium=RSS&amp;at_campaign=rss</link>
@@ -472,30 +496,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/cxddd927jg13o#15</guid>
             <pubDate>Thu, 31 Dec 2026 11:04:13 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/640c/live/14336130-046b-11f2-b462-6bbda1ac84cb.png"/>
-        </item>
-        <item>
-            <title><![CDATA[Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card]]></title>
-            <description><![CDATA[Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo#15</guid>
-            <pubDate>Thu, 31 Dec 2026 00:06:24 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f06/live/37d01850-04ab-11f2-a639-f138f1fbb03c.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Highs, lows & controversy - Scottish sport 2026 in pictures]]></title>
-            <description><![CDATA[From Scotland's World Cup return to the Commonwealth Games in Glasgow, here are the pictures that tell the story of 2026 in Scottish sport.]]></description>
-            <link>https://www.bbc.co.uk/sport/articles/c8qlqq9wk60eo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/articles/c8qlqq9wk60eo#15</guid>
-            <pubDate>Wed, 30 Dec 2026 12:27:57 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/071d/live/2c65bf90-03e0-11f2-857b-116d6e26972c.png"/>
-        </item>
-        <item>
-            <title><![CDATA[How late Scottish manager Mackay brought belief back to Blackburn]]></title>
-            <description><![CDATA[BBC Radio Lancashire's Andy Bayes reflects on the life of ex-Blackburn Rovers manager Don Mackay, who has died aged 86.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o#15</guid>
-            <pubDate>Thu, 31 Dec 2026 13:25:23 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df5c/live/f4ddccf0-0517-11f2-8c99-63d4bb1b0bbe.jpg"/>
         </item>
         <item>
             <title><![CDATA[Five WSL players we should all know about for 2027]]></title>
